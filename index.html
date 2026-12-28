@@ -12,15 +12,16 @@
 
     <!-- SEO & Metadata -->
     <title>Archivos y Recursos de AJ</title>
-    <meta name="description" content="🚀 Optimiza tus juegos: Minecraft, Fortnite, GTA V +FPS. Descarga WinterOS, herramientas PS4 y Android/PC. Todo GRATIS por AJ.">
-    <meta name="keywords" content="AJ, FPS Boost, Minecraft, Fortnite, WinterOS, Android Lag Fix, PS4 Manager Tools, PS4 PKGs, GoldHEN">
+    <meta name="description" content="🚀 Optimiza tus juegos: Minecraft, Fortnite, GTA V +FPS. Juega Roblox en PS4 con AJBlox. Descarga WinterOS, herramientas PS4 y Android/PC. Todo GRATIS por AJ.">
+    <meta name="keywords" content="AJ, FPS Boost, Minecraft, Fortnite, WinterOS, Android Lag Fix, PS4 Manager Tools, PS4 PKGs, GoldHEN, AJBlox PS4, Roblox PS4">
     <meta name="author" content="AJ">
+    <meta name="theme-color" content="#0f172a">
     
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ajfiles.github.io/files/">
     <meta property="og:title" content="Recursos Gamer de AJ 🚀">
-    <meta property="og:description" content="Optimiza tu PC, PS4 y Android al máximo. Descargas directas y seguras.">
+    <meta property="og:description" content="Optimiza tu PC, PS4 y Android al máximo. Ahora también Roblox en PS4 con AJBlox. Descargas directas y seguras.">
     <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/5260/5260498.png">
 
     <!-- Twitter -->
@@ -38,7 +39,7 @@
       "operatingSystem": "Windows, Android, PlayStation 4",
       "applicationCategory": "UtilitiesApplication",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "description": "Colección de optimizaciones, herramientas PS4 y software para FPS Boost."
+      "description": "Colección de optimizaciones, herramientas PS4 (AJBlox, Manager Tools) y software para FPS Boost."
     }
     </script>
 
@@ -106,7 +107,7 @@
         body {
             background-color: #0f172a; 
             overflow-x: hidden;
-            width: 100vw;
+            width: 100%;
         }
 
         /* PERFORMANCE MODE STYLES */
@@ -218,7 +219,7 @@
         .snake-span:nth-child(4) { bottom: -100%; left: 0; width: 2px; height: 100%; background: linear-gradient(360deg, transparent, #06b6d4); animation: snakeAnim4 2.5s linear infinite; animation-delay: 1.875s; }
         @keyframes snakeAnim4 { 0% { bottom: -100%; } 50%, 100% { bottom: 100%; } }
         
-        button:focus-visible, a:focus-visible, .accordion-header:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+        button:focus-visible, a:focus-visible, .accordion-header:focus-visible, .featured-card:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
     </style>
 </head>
 <body class="text-gray-100 transition-colors duration-300 min-h-screen flex flex-col items-center selection:bg-cyan-500 selection:text-white">
@@ -239,9 +240,9 @@
     <canvas id="trailCanvas"></canvas>
     <canvas id="particleCanvas"></canvas>
 
-    <!-- FPS Counter -->
-    <div id="fpsCounter" class="fixed top-4 left-4 z-50 bg-black/80 text-green-400 font-mono text-sm px-3 py-1 rounded border border-green-500/30 shadow-[0_0_10px_rgba(74,222,128,0.2)] select-none">
-        FPS: 144
+    <!-- FPS Counter (REAL) -->
+    <div id="fpsCounter" title="FPS reales medidos en tu navegador" class="fixed top-4 left-4 z-50 bg-black/80 text-green-400 font-mono text-sm px-3 py-1 rounded border border-green-500/30 shadow-[0_0_10px_rgba(74,222,128,0.2)] select-none">
+        FPS: --
     </div>
 
     <!-- Notification Toast -->
@@ -302,13 +303,13 @@
             </div>
             <a href="https://www.youtube.com/@Oficial-AJ" target="_blank" rel="noopener noreferrer" class="social-btn bg-[#ff0000] hover:bg-[#cc0000] text-white px-6 py-3 rounded-xl shadow-lg flex items-center gap-2 font-semibold transition hover:-translate-y-1 click-sfx"><i class="fab fa-youtube"></i> YouTube</a>
             
-            <!-- Botón Discord Modificado (En creación) -->
+            <!-- Botón Discord (En creación) -->
             <a href="#" onclick="event.preventDefault(); showToast('Servidor en creación 🚧');" class="social-btn bg-[#5865F2]/40 hover:bg-[#5865F2]/50 text-white/70 px-6 py-3 rounded-xl shadow-lg flex items-center gap-2 font-semibold transition cursor-not-allowed click-sfx border border-[#5865F2]/30">
                 <i class="fab fa-discord"></i> Discord 
                 <span class="ml-1 px-1.5 py-0.5 text-[9px] font-bold bg-white/20 text-white rounded uppercase shadow-md">Pronto</span>
             </a>
 
-            <!-- Botón WhatsApp Actualizado -->
+            <!-- Botón WhatsApp -->
             <a href="https://chat.whatsapp.com/H75ScpK4XAR2Z292APS6Pu?s=sh&p=a&iam=2" target="_blank" rel="noopener noreferrer" class="social-btn bg-[#25D366] hover:bg-[#128C7E] text-white px-6 py-3 rounded-xl shadow-lg flex items-center gap-2 font-semibold transition hover:-translate-y-1 click-sfx">
                 <i class="fab fa-whatsapp"></i> WhatsApp 
                 <span class="ml-1 px-1.5 py-0.5 text-[9px] font-bold bg-white text-green-600 rounded animate-pulse uppercase shadow-md">Nuevo</span>
@@ -325,7 +326,7 @@
                 <div class="absolute -inset-0.5 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-lg blur opacity-30 group-hover:opacity-75 transition duration-200"></div>
                 <div class="relative flex items-center bg-slate-900 rounded-lg border border-slate-700 shadow-xl">
                     <i class="fas fa-search text-gray-400 ml-4"></i>
-                    <input type="text" id="searchInput" onkeyup="filterContent()" placeholder="Buscar herramienta PS4, juego, archivo u optimización..." aria-label="Buscar"
+                    <input type="text" id="searchInput" onkeyup="filterContent()" placeholder="Buscar: Roblox, AJBlox, PS4, juego, archivo u optimización..." aria-label="Buscar"
                         class="w-full bg-transparent text-gray-200 px-4 py-3 outline-none placeholder-gray-500">
                 </div>
             </div>
@@ -338,25 +339,57 @@
             </div>
         </div>
 
-        <!-- FEATURED SECTION (ÚLTIMAS CARGAS - MÁXIMO 4) -->
+        <!-- Sin resultados de búsqueda -->
+        <div id="noResults" class="hidden glass-panel rounded-xl p-6 text-center border border-slate-700">
+            <i class="fas fa-search-minus text-3xl text-slate-500 mb-3"></i>
+            <p class="text-slate-300 font-semibold">No se encontró nada con esa búsqueda 😕</p>
+            <p class="text-xs text-slate-500 mt-1">Prueba con otro nombre: "AJBlox", "Roblox", "Minecraft", "GoldHEN"...</p>
+        </div>
+
+        <!-- FEATURED SECTION (DESTACADOS) -->
         <section class="reveal-on-scroll w-full flex flex-col items-center">
             <h2 class="w-full text-center text-3xl font-gaming font-bold text-white mb-2 animate-pulse drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">
-                <i class="fas fa-star text-yellow-400 mr-2"></i> ÚLTIMAS CARGAS
+                <i class="fas fa-star text-yellow-400 mr-2"></i> DESTACADOS
             </h2>
 
-            <!-- Separador: Modificaciones (Primero en Últimas Cargas) -->
+            <!-- Separador 1: Últimas Cargas (general) -->
             <div class="w-full flex items-center gap-4 mb-4 mt-2 opacity-80">
                 <div class="h-px bg-slate-700 flex-1"></div>
-                <span class="text-sm font-gaming font-bold text-slate-400 tracking-wider uppercase">Modificaciones</span>
+                <span class="text-sm font-gaming font-bold text-slate-400 tracking-wider uppercase">Últimas Cargas</span>
                 <div class="h-px bg-slate-700 flex-1"></div>
             </div>
 
-            <!-- Lista Modificaciones (#1 y #2) -->
+            <!-- Lista Últimas Cargas (#1 AJBlox y #2 PS4 Manager) -->
             <div class="w-full flex flex-col gap-4 mb-6">
                 
-                <!-- Card 1: PS4 MANAGER TOOLS AJ (ACTUALIZADO A v4.5.22) -->
-                <div onclick="navigateTo('ps4manager');" class="w-full max-w-2xl mx-auto glass-panel rounded-xl p-4 relative overflow-hidden group hover:bg-slate-800/80 transition-colors rgb-border flex flex-col sm:flex-row items-center justify-between gap-4 cursor-pointer">
+                <!-- Card 1: AJBLOX PS4 (NUEVO - ÚLTIMO PUBLICADO) -->
+                <div onclick="navigateTo('ajblox');" class="featured-card w-full max-w-2xl mx-auto glass-panel rounded-xl p-4 relative overflow-hidden group hover:bg-slate-800/80 transition-colors rgb-border flex flex-col sm:flex-row items-center justify-between gap-4 cursor-pointer">
                     <div class="tilt-shine"></div>
+                    <div class="flex items-center gap-4 z-10 relative w-full">
+                        <div class="w-14 h-14 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center text-red-400 text-2xl flex-shrink-0 relative overflow-hidden">
+                            <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+                            <i class="fas fa-cube relative z-10"><i class="fab fa-playstation absolute -bottom-1 -right-3 text-xs text-blue-400"></i></i>
+                        </div>
+                        <div class="text-left flex-1">
+                            <h3 class="font-gaming text-lg sm:text-xl font-bold text-white leading-tight flex items-center flex-wrap gap-2 mb-1">
+                                AJBlox PS4
+                                <span class="bg-red-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 animate-pulse whitespace-nowrap">
+                                    ÚLTIMO PUBLICADO <span class="bg-white text-red-600 px-1 rounded">HOT</span> <i class="fas fa-fire text-yellow-300"></i>
+                                </span>
+                            </h3>
+                            <p class="text-[10px] bg-red-600/30 text-red-300 border border-red-500/50 rounded px-1.5 py-0.5 inline-block mb-1 font-bold">VERSIÓN 04.00 • REVISIÓN 30</p>
+                            <p class="text-xs text-gray-400 line-clamp-2">Juega Roblox en tu PlayStation 4 con magia (jailbreak) o GoldHEN.</p>
+                        </div>
+                    </div>
+                    <div class="z-10 relative hidden sm:block">
+                        <button class="bg-red-600/20 group-hover:bg-red-600 text-red-400 group-hover:text-white px-4 py-2 rounded-lg text-sm font-bold transition">Ver</button>
+                    </div>
+                </div>
+
+                <!-- Card 2: PS4 MANAGER TOOLS AJ (HOT) -->
+                <div onclick="navigateTo('ps4manager');" class="featured-card w-full max-w-2xl mx-auto glass-panel rounded-xl p-4 relative overflow-hidden group hover:bg-slate-800/80 transition-colors border border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4 cursor-pointer">
+                    <div class="tilt-shine"></div>
+                    <div class="absolute top-2 right-2 sm:hidden bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 z-10">HOT <i class="fas fa-fire text-yellow-300"></i></div>
                     <div class="flex items-center gap-4 z-10 relative w-full">
                         <div class="w-14 h-14 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center text-blue-400 text-2xl flex-shrink-0 relative overflow-hidden">
                             <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
@@ -365,9 +398,7 @@
                         <div class="text-left flex-1">
                             <h3 class="font-gaming text-lg sm:text-xl font-bold text-white leading-tight flex items-center flex-wrap gap-2 mb-1">
                                 PS4 MANAGER TOOLS AJ
-                                <span class="bg-red-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 animate-pulse whitespace-nowrap">
-                                    ÚLTIMO PUBLICADO <span class="bg-white text-red-600 px-1 rounded">HOT</span> <i class="fas fa-fire text-yellow-300"></i>
-                                </span>
+                                <span class="hidden sm:flex bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg whitespace-nowrap items-center gap-1">HOT <i class="fas fa-fire text-yellow-300"></i></span>
                             </h3>
                             <p class="text-[10px] bg-blue-600/30 text-blue-300 border border-blue-500/50 rounded px-1.5 py-0.5 inline-block mb-1 font-bold">VERSIÓN 4.5.22 • PC & ANDROID</p>
                             <p class="text-xs text-gray-400 line-clamp-2">Herramienta todo en uno para gestionar funciones de PS4 GOLDHEN en PC o Android.</p>
@@ -377,42 +408,34 @@
                         <button class="bg-blue-600/20 group-hover:bg-blue-600 text-blue-400 group-hover:text-white px-4 py-2 rounded-lg text-sm font-bold transition">Ver</button>
                     </div>
                 </div>
-
-                <!-- Card 2: Quitar Candado Claro -->
-                <div onclick="navigateTo('candado-claro');" class="w-full max-w-2xl mx-auto glass-panel rounded-xl p-4 relative overflow-hidden group hover:bg-slate-800/80 transition-colors border border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4 cursor-pointer">
-                    <div class="tilt-shine"></div>
-                    <div class="absolute top-2 right-2 sm:hidden bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 z-10">HOT <i class="fas fa-fire text-yellow-300"></i></div>
-                    <div class="flex items-center gap-4 z-10 relative w-full">
-                        <div class="w-14 h-14 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center text-red-500 text-2xl flex-shrink-0 relative overflow-hidden">
-                            <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
-                            <i class="fas fa-unlock-alt relative z-10"></i>
-                        </div>
-                        <div class="text-left flex-1">
-                            <h3 class="font-gaming text-lg sm:text-xl font-bold text-white leading-tight flex items-center flex-wrap gap-2 mb-1">
-                                Quitar Candado Claro
-                                <span class="hidden sm:flex bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg whitespace-nowrap items-center gap-1">HOT <i class="fas fa-fire text-yellow-300"></i></span>
-                            </h3>
-                            <p class="text-xs text-gray-400 line-clamp-2">Desbloquea tu dispositivo Claro de forma fácil y segura.</p>
-                        </div>
-                    </div>
-                    <div class="z-10 relative hidden sm:block">
-                        <button class="bg-red-600/20 group-hover:bg-red-600 text-red-400 group-hover:text-white px-4 py-2 rounded-lg text-sm font-bold transition">Ver</button>
-                    </div>
-                </div>
             </div>
 
-            <!-- Separador: Últimas Cargas -->
+            <!-- Separador 2: Últimas Cargas PS4 -->
             <div class="w-full flex items-center gap-4 mb-4 opacity-80">
                 <div class="h-px bg-slate-700 flex-1"></div>
-                <span class="text-sm font-gaming font-bold text-slate-400 tracking-wider uppercase">Últimas Cargas</span>
+                <span class="text-sm font-gaming font-bold text-slate-400 tracking-wider uppercase">Últimas Cargas PS4</span>
                 <div class="h-px bg-slate-700 flex-1"></div>
             </div>
 
-            <!-- Carrusel / Grid (#3 y #4) -->
+            <!-- Carrusel PS4 (#1 AJBlox, #2 AJ Control, #3 Geforce Now) -->
             <div id="featuredSection" class="w-full flex justify-center gap-6 overflow-x-auto py-2 px-4 scrollbar-hide flex-wrap md:flex-nowrap">
                 
-                <!-- Card 3: AJ Control All PS4 -->
-                <div onclick="navigateTo('ajcontrol');" class="w-72 md:w-80 flex-shrink-0 glass-panel rounded-2xl p-4 relative overflow-hidden group tilt-card hover:bg-slate-800/80 transition-colors border border-slate-700 cursor-pointer">
+                <!-- Card: AJBlox PS4 (NUEVO - ÚLTIMO PUBLICADO) -->
+                <div onclick="navigateTo('ajblox');" class="featured-card w-72 md:w-80 flex-shrink-0 glass-panel rounded-2xl p-4 relative overflow-hidden group tilt-card hover:bg-slate-800/80 transition-colors border border-red-500/40 cursor-pointer">
+                    <div class="tilt-shine"></div>
+                    <div class="absolute top-2 right-2 bg-red-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 z-10">ÚLTIMO PUBLICADO <span class="bg-white text-red-600 px-1 rounded">HOT</span> <i class="fas fa-fire text-yellow-300"></i></div>
+                    <div class="h-24 mb-3 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center text-4xl text-red-400 relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+                        <i class="fas fa-cube relative z-10"><i class="fab fa-playstation absolute -bottom-2 -right-4 text-xl text-blue-400"></i></i>
+                    </div>
+                    <h3 class="font-gaming text-lg md:text-xl font-bold text-white mb-1 relative z-10">AJBlox PS4</h3>
+                    <p class="text-[10px] bg-red-600/30 text-red-300 border border-red-500/50 rounded px-1.5 py-0.5 inline-block mb-1 relative z-10 font-bold">VERSIÓN 04.00 • REV 30</p>
+                    <p class="text-xs text-gray-400 mb-3 line-clamp-2 relative z-10">Roblox en tu PS4 con magia (jailbreak) o GoldHEN.</p>
+                    <button class="w-full bg-red-600/20 group-hover:bg-red-600 text-red-400 group-hover:text-white py-2 rounded-lg text-sm font-bold transition click-sfx relative z-10">Ver Archivo</button>
+                </div>
+
+                <!-- Card: AJ Control All PS4 -->
+                <div onclick="navigateTo('ajcontrol');" class="featured-card w-72 md:w-80 flex-shrink-0 glass-panel rounded-2xl p-4 relative overflow-hidden group tilt-card hover:bg-slate-800/80 transition-colors border border-slate-700 cursor-pointer">
                     <div class="tilt-shine"></div>
                     <div class="absolute top-2 right-2 bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 z-10">HOT <i class="fas fa-fire text-yellow-300"></i></div>
                     <div class="h-24 mb-3 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center text-4xl text-purple-500 relative overflow-hidden">
@@ -425,8 +448,8 @@
                     <button class="w-full bg-purple-600/20 group-hover:bg-purple-600 text-purple-400 group-hover:text-white py-2 rounded-lg text-sm font-bold transition click-sfx relative z-10">Ver Archivo</button>
                 </div>
 
-                <!-- Card 4: Geforce Now PS4 -->
-                <div onclick="navigateTo('geforcenow');" class="w-72 md:w-80 flex-shrink-0 glass-panel rounded-2xl p-4 relative overflow-hidden group tilt-card hover:bg-slate-800/80 transition-colors border border-slate-700 cursor-pointer">
+                <!-- Card: Geforce Now PS4 -->
+                <div onclick="navigateTo('geforcenow');" class="featured-card w-72 md:w-80 flex-shrink-0 glass-panel rounded-2xl p-4 relative overflow-hidden group tilt-card hover:bg-slate-800/80 transition-colors border border-slate-700 cursor-pointer">
                     <div class="tilt-shine"></div>
                     <div class="absolute top-2 right-2 bg-blue-600 text-[10px] font-bold px-2 py-0.5 rounded text-white shadow-lg flex items-center gap-1 z-10">HOT <i class="fas fa-fire text-yellow-300"></i></div>
                     <div class="h-24 mb-3 rounded-lg bg-slate-900 border border-slate-700 flex items-center justify-center text-4xl text-green-500 relative overflow-hidden">
@@ -450,8 +473,44 @@
             </div>
             <div class="flex flex-col gap-3" id="ps4List">
 
-                <!-- 1. PS4 MANAGER TOOLS AJ (ACTUALIZADO A v4.5.22 - PC y ANDROID) -->
-                <div id="ps4manager" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300 border border-blue-500/40 shadow-[0_0_15px_rgba(59,130,246,0.15)]">
+                <!-- 1. AJBLOX PS4 (NUEVO - ÚLTIMO PUBLICADO) -->
+                <div id="ajblox" data-keywords="roblox ajblox aj box playstation jailbreak magia goldhen pkg homebrew" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300 border border-red-500/40 shadow-[0_0_15px_rgba(239,68,68,0.15)]">
+                    <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-red-900/50 flex items-center justify-center text-red-400 border border-red-700/50 text-lg">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <span class="font-semibold text-lg item-title flex items-center flex-wrap gap-2">
+                                AJBlox PS4
+                                <span class="text-xs font-mono text-red-300 bg-red-950/80 border border-red-700/50 px-2 py-0.5 rounded">v04.00 REV 30</span>
+                                <span class="px-2 py-0.5 text-[10px] font-bold text-white bg-red-600 rounded flex items-center gap-1 shadow-[0_0_10px_rgba(220,38,38,0.5)] badge-anim whitespace-nowrap">
+                                    ÚLTIMO PUBLICADO <span class="bg-white text-red-600 px-1 rounded">HOT</span> <i class="fas fa-fire text-yellow-300"></i>
+                                </span>
+                            </span>
+                        </div>
+                        <i class="fas fa-chevron-down transform transition-transform duration-300 text-slate-500"></i>
+                    </button>
+                    <div class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                        <div class="p-5 border-t border-slate-700 bg-slate-900/30 flex flex-col gap-3">
+                            <p class="text-sm text-gray-300 border-l-4 border-red-500 pl-3 bg-red-900/20 py-2 rounded-r">
+                                Juega <strong>Roblox</strong> directamente en tu <strong>PlayStation 4</strong>. Aplicación homebrew para consolas con magia (jailbreak) o GoldHEN. Versión 04.00 Revisión 30, descarga directa desde Ko-fi (puedes donar si deseas, ayudarías a impulsar el proyecto).
+                            </p>
+                            <div class="text-sm text-yellow-200 border-l-4 border-yellow-500 pl-3 bg-yellow-900/20 py-2 rounded-r flex items-start gap-2">
+                                <i class="fas fa-exclamation-triangle mt-1"></i>
+                                <p><strong>Requisito:</strong> PS4 con jailbreak/GoldHEN activo. App no oficial, sin afiliación con Roblox.</p>
+                            </div>
+                            <!-- Enlace directo a Ko-fi, SIN acortador -->
+                            <a href="https://ko-fi.com/s/8b9f73e149" target="_blank" rel="noopener noreferrer" class="link-hover click-sfx flex items-center gap-2 text-cyan-400 font-semibold">
+                                <i class="fas fa-download"></i> Descargar AJBlox PS4 v04.00 (Rev 30)
+                                <span class="bg-cyan-500 text-black text-[9px] px-1.5 py-0.5 rounded font-bold animate-pulse">RECIENTE</span>
+                                <i class="fas fa-external-link-alt text-xs opacity-70 ml-auto"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. PS4 MANAGER TOOLS AJ (v4.5.22 - PC y ANDROID - HOT) -->
+                <div id="ps4manager" data-keywords="goldhen manager tools ftp pc android" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-blue-900/50 flex items-center justify-center text-blue-400 border border-blue-700/50 text-lg">
@@ -460,8 +519,8 @@
                             <span class="font-semibold text-lg item-title flex items-center flex-wrap gap-2">
                                 PS4 MANAGER TOOLS AJ
                                 <span class="text-xs font-mono text-cyan-300 bg-cyan-950/80 border border-cyan-700/50 px-2 py-0.5 rounded">v4.5.22</span>
-                                <span class="px-2 py-0.5 text-[10px] font-bold text-white bg-red-600 rounded flex items-center gap-1 shadow-[0_0_10px_rgba(220,38,38,0.5)] badge-anim">
-                                    NUEVO <i class="fas fa-fire-alt text-yellow-100"></i>
+                                <span class="px-2 py-0.5 text-[10px] font-bold text-white bg-blue-600 rounded flex items-center gap-1 shadow-[0_0_10px_rgba(37,99,235,0.5)]">
+                                    HOT <i class="fas fa-fire text-yellow-300"></i>
                                 </span>
                             </span>
                         </div>
@@ -487,8 +546,8 @@
                     </div>
                 </div>
 
-                <!-- 2. AJ CONTROL ALL PS4 -->
-                <div id="ajcontrol" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                <!-- 3. AJ CONTROL ALL PS4 -->
+                <div id="ajcontrol" data-keywords="control mando gamepad dualshock" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-purple-900/50 flex items-center justify-center text-purple-400 border border-purple-700/50"><i class="fas fa-gamepad"></i></div>
@@ -526,8 +585,8 @@
                     </div>
                 </div>
 
-                <!-- 3. Geforce Now PS4 -->
-                <div id="geforcenow" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                <!-- 4. Geforce Now PS4 -->
+                <div id="geforcenow" data-keywords="nube cloud streaming geforce" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-green-900/50 flex items-center justify-center text-green-400 border border-green-700/50"><i class="fas fa-cloud"></i></div>
@@ -565,7 +624,7 @@
             <div class="flex flex-col gap-3" id="gamesList">
 
                 <!-- Fortnite -->
-                <div id="fortnite" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                <div id="fortnite" data-keywords="fps optimizacion battle royale" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-blue-900/50 flex items-center justify-center text-blue-400 border border-blue-700/50"><i class="fas fa-shield-alt"></i></div>
@@ -584,7 +643,7 @@
                 </div>
 
                 <!-- Minecraft -->
-                <div id="minecraft" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                <div id="minecraft" data-keywords="java bedrock fps" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-green-900/50 flex items-center justify-center text-green-400 border border-green-700/50"><i class="fas fa-cube"></i></div>
@@ -737,7 +796,7 @@
                 </div>
 
                  <!-- GTA V -->
-                 <div id="gtav" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                 <div id="gtav" data-keywords="gta 5 grand theft auto" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-green-800/50 flex items-center justify-center text-green-300 border border-green-600/50"><i class="fas fa-dollar-sign"></i></div>
@@ -764,8 +823,8 @@
             </div>
             <div class="flex flex-col gap-3" id="androidList">
                 
-                <!-- A. QUITAR CANDADO CLARO -->
-                <div id="candado-claro" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300 border border-blue-500/30 shadow-[0_0_15px_rgba(59,130,246,0.1)]">
+                <!-- A. QUITAR CANDADO CLARO (ahora solo aquí, fuera de destacados) -->
+                <div id="candado-claro" data-keywords="claro unlock desbloqueo sim" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300 border border-blue-500/30 shadow-[0_0_15px_rgba(59,130,246,0.1)]">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-red-900/50 flex items-center justify-center text-red-400 border border-red-700/50 text-lg">
@@ -792,7 +851,7 @@
                 </div>
 
                 <!-- B. OPTIMIZACIÓN SAMSUNG -->
-                <div id="samsung-opti" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                <div id="samsung-opti" data-keywords="samsung s22 ultra bloatware bateria adb" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <div class="w-10 h-10 rounded-lg bg-pink-900/50 flex items-center justify-center text-pink-400 border border-pink-700/50 text-lg">
@@ -870,7 +929,7 @@
                 </div>
 
                 <!-- F. FREEFIRE -->
-                 <div id="freefire" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
+                 <div id="freefire" data-keywords="free fire hacks root magisk" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
                             <i class="fas fa-crosshairs text-xl w-6 text-center text-gray-400"></i>
@@ -894,7 +953,7 @@
                 <h2 class="text-xl font-bold mb-4 flex items-center justify-center gap-2">
                     <i class="fab fa-windows text-blue-400"></i> Sistema Operativo (WinterOS)
                 </h2>
-                <div id="winteros" class="accordion-item bg-slate-800/50 rounded-lg overflow-hidden search-item transition-all duration-300">
+                <div id="winteros" data-keywords="windows 10 11 iso ltsc rev14" class="accordion-item bg-slate-800/50 rounded-lg overflow-hidden search-item transition-all duration-300">
                     <span class="hidden item-title">WinterOS Windows ISO</span>
                     <button class="accordion-header w-full p-3 text-center hover:bg-slate-700 transition font-medium flex justify-center gap-2 items-center click-sfx" aria-expanded="false">
                         Ver ISOs Disponibles <i class="fas fa-chevron-down transform transition-transform duration-300 text-sm"></i>
@@ -1080,12 +1139,12 @@
         </div>
     </div>
 
-    <!-- Modal de Video -->
+    <!-- Modal de Video (carga diferida: el iframe solo carga al abrir) -->
     <div id="videoModal" role="dialog" aria-modal="true" class="fixed inset-0 z-[110] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 transition-opacity">
-        <div class="glass-panel w-full max-w-4xl rounded-2xl relative overflow-hidden shadow-2xl animate-blob" style="animation: none;">
+        <div class="glass-panel w-full max-w-4xl rounded-2xl relative overflow-hidden shadow-2xl">
             <button onclick="closeModal('videoModal')" class="absolute top-2 right-4 text-white hover:text-red-400 text-3xl z-10 font-bold click-sfx">&times;</button>
             <div class="w-full relative" style="padding-top: 56.25%;">
-                <iframe src="https://player.vimeo.com/video/1074788174" class="absolute top-0 left-0 w-full h-full rounded-lg" allow="autoplay; fullscreen" allowfullscreen></iframe>
+                <iframe data-src="https://player.vimeo.com/video/1074788174" src="about:blank" title="Video explicativo del acortador" class="absolute top-0 left-0 w-full h-full rounded-lg" allow="autoplay; fullscreen" allowfullscreen></iframe>
             </div>
         </div>
     </div>
@@ -1331,7 +1390,7 @@
         function navigateTo(id) {
             if(window.innerWidth < 768) { filterCategory('all'); }
             else {
-                if(['ps4manager','ajcontrol','geforcenow'].includes(id)) {
+                if(['ajblox','ps4manager','ajcontrol','geforcenow'].includes(id)) {
                     filterCategory('ps4', document.querySelectorAll('.filter-btn')[1]);
                 } else if(['minecraft','fortnite','schedule','wd2','dragonball','pes2017','rocketleague','cod','gtav'].includes(id)) {
                     filterCategory('pc', document.querySelectorAll('.filter-btn')[2]);
@@ -1457,6 +1516,7 @@
 
         // --- FILTERS ---
         function filterCategory(category, btnElement) {
+            if (!btnElement && category === 'all') btnElement = document.querySelector('.filter-btn');
             document.querySelectorAll('.filter-btn').forEach(btn => {
                 btn.classList.remove('active'); btn.setAttribute('aria-selected', 'false');
             });
@@ -1469,29 +1529,49 @@
             };
             document.getElementById('searchInput').value = '';
             document.querySelectorAll('.search-item').forEach(item => item.style.display = '');
+            const nr = document.getElementById('noResults');
+            if (nr) nr.classList.add('hidden');
             if (category === 'all') { Object.values(sections).forEach(sec => { if(sec) sec.style.display = 'block'; }); }
             else { Object.values(sections).forEach(sec => { if(sec) sec.style.display = 'none'; }); if(sections[category]) sections[category].style.display = 'block'; }
         }
 
-        // --- SEARCH ---
+        // --- SEARCH (título + palabras clave, oculta secciones vacías y avisa si no hay resultados) ---
         function filterContent() {
             const input = document.getElementById('searchInput');
-            const filter = input.value.toUpperCase();
+            const filter = input.value.trim().toUpperCase();
             const items = document.querySelectorAll('.search-item');
+            const featured = document.getElementById('featuredSection').parentElement;
+            const noResults = document.getElementById('noResults');
+            const sectionEls = ['ps4Section','gamesSection','androidSection','osSection'].map(id => document.getElementById(id));
+            let visibleCount = 0;
+
             if (filter.length > 0) {
-                document.getElementById('featuredSection').parentElement.style.display = 'none'; 
-                document.getElementById('ps4Section').style.display = 'block';
-                document.getElementById('gamesSection').style.display = 'block';
-                document.getElementById('androidSection').style.display = 'block';
-                document.getElementById('osSection').style.display = 'block';
-                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active')); 
+                featured.style.display = 'none';
+                sectionEls.forEach(sec => { if(sec) sec.style.display = 'block'; });
+                document.querySelectorAll('.filter-btn').forEach(btn => { btn.classList.remove('active'); btn.setAttribute('aria-selected','false'); });
             } else {
-                document.getElementById('featuredSection').parentElement.style.display = 'flex';
+                featured.style.display = 'flex';
+                sectionEls.forEach(sec => { if(sec) sec.style.display = 'block'; });
+                const allBtn = document.querySelector('.filter-btn');
+                if (allBtn) { allBtn.classList.add('active'); allBtn.setAttribute('aria-selected','true'); }
             }
+
             items.forEach(item => {
-                const title = item.querySelector('.item-title')?.innerText || '';
-                if ((title).toUpperCase().indexOf(filter) > -1) item.style.display = ""; else item.style.display = "none";
+                const title = item.querySelector('.item-title')?.textContent || '';
+                const keywords = item.getAttribute('data-keywords') || '';
+                const match = (title + ' ' + keywords).toUpperCase().indexOf(filter) > -1;
+                item.style.display = match ? '' : 'none';
+                if (match) visibleCount++;
             });
+
+            if (filter.length > 0) {
+                sectionEls.forEach(sec => {
+                    if (!sec) return;
+                    const hasVisible = Array.from(sec.querySelectorAll('.search-item')).some(it => it.style.display !== 'none');
+                    sec.style.display = hasVisible ? 'block' : 'none';
+                });
+            }
+            if (noResults) noResults.classList.toggle('hidden', !(filter.length > 0 && visibleCount === 0));
         }
 
         // --- CLIPBOARD CON FALLBACK SEGURO ---
@@ -1528,11 +1608,13 @@
         function copyNequi(text) {
             copyToClipboard(text, "¡Número copiado!");
         }
+        let toastTimer;
         function showToast(message) {
             const toast = document.getElementById('toast');
             document.getElementById('toastMsg').innerText = message;
             toast.classList.remove('opacity-0', 'translate-y-10');
-            setTimeout(() => toast.classList.add('opacity-0', 'translate-y-10'), 3000);
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-10'), 3000);
         }
 
         const revealElements = document.querySelectorAll('.reveal-on-scroll');
@@ -1541,17 +1623,26 @@
         }, { threshold: 0.1 });
         revealElements.forEach(el => revealObserver.observe(el));
 
-        function updateFPS() {
-            const baseFPS = 144; let currentFPS = baseFPS;
-            if (Math.random() < 0.1) currentFPS = baseFPS - (Math.floor(Math.random() * 15) + 5);
-            else currentFPS = baseFPS - Math.floor(Math.random() * 5);
+        // --- CONTADOR FPS REAL (medido con requestAnimationFrame) ---
+        (function() {
             const el = document.getElementById('fpsCounter');
-            el.textContent = "FPS: " + currentFPS;
-            if(currentFPS > 130) el.className = el.className.replace(/text-\w+-\d+/, 'text-green-400');
-            else if(currentFPS > 100) el.className = el.className.replace(/text-\w+-\d+/, 'text-yellow-400');
-            else el.className = el.className.replace(/text-\w+-\d+/, 'text-orange-400');
-        }
-        setInterval(updateFPS, 200);
+            if (!el) return;
+            let frames = 0;
+            let last = performance.now();
+            function loop(now) {
+                frames++;
+                if (now - last >= 1000) {
+                    const fps = Math.round((frames * 1000) / (now - last));
+                    el.textContent = 'FPS: ' + fps;
+                    el.classList.remove('text-green-400', 'text-yellow-400', 'text-orange-400');
+                    el.classList.add(fps > 50 ? 'text-green-400' : (fps > 28 ? 'text-yellow-400' : 'text-orange-400'));
+                    frames = 0;
+                    last = now;
+                }
+                requestAnimationFrame(loop);
+            }
+            requestAnimationFrame(loop);
+        })();
 
         function updateOnlineUsers() {
             const el = document.getElementById('onlineUsers');
@@ -1643,6 +1734,15 @@
             header.setAttribute('tabindex', '0');
         });
 
+        // --- TARJETAS DESTACADAS ACCESIBLES CON TECLADO ---
+        document.querySelectorAll('.featured-card').forEach(card => {
+            card.setAttribute('tabindex', '0');
+            card.setAttribute('role', 'button');
+            card.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); }
+            });
+        });
+
         // TikTok Logic
         function toggleTikTok() {
             const panel = document.getElementById('tiktokPanel');
@@ -1675,7 +1775,7 @@
             if(!modal) return;
             modal.classList.add('hidden'); modal.classList.remove('flex');
             modal.setAttribute('aria-modal', 'false');
-            if(id === 'videoModal') { const iframe = modal.querySelector('iframe'); const src = iframe.src; iframe.src = ''; iframe.src = src; }
+            if(id === 'videoModal') { const iframe = modal.querySelector('iframe'); if(iframe) iframe.src = 'about:blank'; }
         }
         window.onclick = function(event) { if (event.target.classList.contains('fixed') && event.target.id) closeModal(event.target.id); }
         document.addEventListener('keydown', (e) => {
@@ -1684,7 +1784,11 @@
             }
         });
 
-        function showVideoModal() { showModal('videoModal'); }
+        function showVideoModal() {
+            const iframe = document.querySelector('#videoModal iframe');
+            if (iframe && iframe.dataset.src) iframe.src = iframe.dataset.src;
+            showModal('videoModal');
+        }
         function toggleTheme() {
             document.body.classList.toggle('light-mode');
             const btnIcon = document.querySelector('.theme-btn i');
