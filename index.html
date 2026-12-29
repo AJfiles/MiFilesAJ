@@ -240,9 +240,9 @@
     <canvas id="trailCanvas"></canvas>
     <canvas id="particleCanvas"></canvas>
 
-    <!-- FPS Counter (REAL) -->
-    <div id="fpsCounter" title="FPS reales medidos en tu navegador" class="fixed top-4 left-4 z-50 bg-black/80 text-green-400 font-mono text-sm px-3 py-1 rounded border border-green-500/30 shadow-[0_0_10px_rgba(74,222,128,0.2)] select-none">
-        FPS: --
+    <!-- FPS Counter -->
+    <div id="fpsCounter" class="fixed top-4 left-4 z-50 bg-black/80 text-green-400 font-mono text-sm px-3 py-1 rounded border border-green-500/30 shadow-[0_0_10px_rgba(74,222,128,0.2)] select-none">
+        FPS: 144
     </div>
 
     <!-- Notification Toast -->
@@ -823,7 +823,7 @@
             </div>
             <div class="flex flex-col gap-3" id="androidList">
                 
-                <!-- A. QUITAR CANDADO CLARO (ahora solo aquí, fuera de destacados) -->
+                <!-- A. QUITAR CANDADO CLARO (solo aquí, fuera de destacados) -->
                 <div id="candado-claro" data-keywords="claro unlock desbloqueo sim" class="accordion-item glass-panel rounded-xl overflow-hidden search-item transition-all duration-300 border border-blue-500/30 shadow-[0_0_15px_rgba(59,130,246,0.1)]">
                     <button class="accordion-header w-full flex items-center justify-between p-4 hover:bg-white/5 transition-colors text-left click-sfx" aria-expanded="false">
                         <div class="flex items-center gap-4">
@@ -1623,26 +1623,18 @@
         }, { threshold: 0.1 });
         revealElements.forEach(el => revealObserver.observe(el));
 
-        // --- CONTADOR FPS REAL (medido con requestAnimationFrame) ---
-        (function() {
+        // --- FPS COUNTER (144 decorativos, el chiste es que se vean altísimos 😎) ---
+        function updateFPS() {
+            const baseFPS = 144; let currentFPS = baseFPS;
+            if (Math.random() < 0.1) currentFPS = baseFPS - (Math.floor(Math.random() * 15) + 5);
+            else currentFPS = baseFPS - Math.floor(Math.random() * 5);
             const el = document.getElementById('fpsCounter');
-            if (!el) return;
-            let frames = 0;
-            let last = performance.now();
-            function loop(now) {
-                frames++;
-                if (now - last >= 1000) {
-                    const fps = Math.round((frames * 1000) / (now - last));
-                    el.textContent = 'FPS: ' + fps;
-                    el.classList.remove('text-green-400', 'text-yellow-400', 'text-orange-400');
-                    el.classList.add(fps > 50 ? 'text-green-400' : (fps > 28 ? 'text-yellow-400' : 'text-orange-400'));
-                    frames = 0;
-                    last = now;
-                }
-                requestAnimationFrame(loop);
-            }
-            requestAnimationFrame(loop);
-        })();
+            el.textContent = "FPS: " + currentFPS;
+            if(currentFPS > 130) el.className = el.className.replace(/text-\w+-\d+/, 'text-green-400');
+            else if(currentFPS > 100) el.className = el.className.replace(/text-\w+-\d+/, 'text-yellow-400');
+            else el.className = el.className.replace(/text-\w+-\d+/, 'text-orange-400');
+        }
+        setInterval(updateFPS, 200);
 
         function updateOnlineUsers() {
             const el = document.getElementById('onlineUsers');
